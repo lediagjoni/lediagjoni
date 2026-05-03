@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<title>Katedralja e Parisit</title>
+
+<style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background-color: #eef2f7;
+}
+
+header {
+    background: linear-gradient(to right, #2c3e50, #34495e);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+nav {
+    background-color: #1a252f;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f39c12;
+}
+
+section {
+    margin: 20px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #2c3e50;
+}
+
+.card {
+    background-color: #f7f9fb;
+    padding: 15px;
+    margin: 10px 0;
+    border-left: 5px solid #2c3e50;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table, th, td {
+    border: 1px solid #ccc;
+}
+
+th, td {
+    padding: 10px;
+}
+
+footer {
+    background-color: #1a252f;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>Katedralja e Parisit</h1>
+    <p>Roman nga Victor Hugo</p>
+</header>
+
+<nav>
+    <a href="#info">Info</a>
+    <a href="#permbledhje">Përmbledhje</a>
+    <a href="#analize">Analizë</a>
+    <a href="#personazhe">Personazhe</a>
+    <a href="#autori">Autori</a>
+    <a href="#mesazhi">Mesazhi</a>
+    <a href="#momente">Momente</a>
+</nav>
+
+<section id="info">
+    <h2>📌 Informacione kryesore</h2>
+
+    <table>
+        <tr><th>Autori</th><td>Victor Hugo</td></tr>
+        <tr><th>Koha e ngjarjes</th><td>Shekulli XV</td></tr>
+        <tr><th>Vendi</th><td>Paris, rreth Katedrales Notre-Dame</td></tr>
+        <tr><th>Zhanri</th><td>Roman dramatik dhe historik</td></tr>
+    </table>
+
+    <p>
+    Vepra “Katedralja e Parisit” është një nga romanet më të rëndësishme të letërsisë botërore.
+    Ajo paraqet jetën në Parisin mesjetar dhe tregon përplasjen mes shoqërisë, individit dhe fatit.
+    </p>
+</section>
+
+<section id="permbledhje">
+    <h2>📖 Përmbledhje</h2>
+
+    <p>
+    Ngjarjet zhvillohen në Paris në shekullin XV dhe kanë në qendër Katedralen Notre-Dame.
+    Ajo është simboli kryesor i historisë dhe vendi ku ndërthuren fatet e personazheve.
+    </p>
+
+    <p>
+    Esmeralda është një vajzë e re, e bukur dhe e pafajshme që jeton duke kërcyer në rrugët e Parisit.
+    Ajo bëhet viktimë e paragjykimeve dhe padrejtësive të shoqërisë, edhe pse nuk ka bërë asnjë faj.
+    </p>
+
+    <p>
+    Quasimodo është kambanari i katedrales, i refuzuar nga shoqëria për shkak të pamjes së tij.
+    Megjithatë, ai ka një zemër të pastër dhe tregon dashuri dhe besnikëri të madhe ndaj Esmeraldës.
+    </p>
+
+    <p>
+    Frollo, prifti i katedrales, përjeton një konflikt të fortë të brendshëm dhe zhvillon një obsesion
+    të rrezikshëm për Esmeraldën, gjë që çon në vendime tragjike.
+    </p>
+
+    <p>
+    Historia përfundon me një fund dramatik që tregon pasojat e paragjykimeve, dashurisë së pakontrolluar
+    dhe padrejtësisë shoqërore.
+    </p>
+</section>
+
+<section id="analize">
+    <h2>🔍 Analizë</h2>
+
+    <div class="card">
+        <p><strong>Temat:</strong> Padrejtësia, paragjykimi, dashuria, fati, vetmia</p>
+    </div>
+
+    <div class="card">
+        <p><strong>Konflikti:</strong> Individi kundër shoqërisë dhe ndjenjat kundër moralit</p>
+    </div>
+
+    <div class="card">
+        <p><strong>Simbolika:</strong> Katedralja Notre-Dame simbolizon fatin dhe historinë e njerëzve</p>
+    </div>
+</section>
+
+<section id="personazhe">
+    <h2>👥 Personazhet</h2>
+
+    <div class="card">
+        <h3>Esmeralda</h3>
+        <p>Vajzë e bukur dhe e pafajshme që përballet me padrejtësi të mëdha.</p>
+    </div>
+
+    <div class="card">
+        <h3>Quasimodo</h3>
+        <p>I refuzuar nga shoqëria, por me zemër shumë të mirë dhe besnike.</p>
+    </div>
+
+    <div class="card">
+        <h3>Frollo</h3>
+        <p>Prift inteligjent që shkatërrohet nga obsesioni dhe dëshirat e tij.</p>
+    </div>
+</section>
+
+<!-- AUTORI I ZGJERUAR -->
+<section id="autori">
+    <h2>✍️ Autori</h2>
+
+    <p>
+    Victor Hugo ishte një nga shkrimtarët më të mëdhenj francezë dhe një figurë qendrore e romantizmit në letërsi.
+    Ai lindi në vitin 1802 dhe vdiq në vitin 1885, duke lënë pas një trashëgimi të jashtëzakonshme letrare.
+    </p>
+
+    <p>
+    Që në moshë të re ai tregoi talent të madh për shkrim dhe u bë një nga autorët më të lexuar në Evropë.
+    Veprat e tij janë të njohura për stilin emocional, përshkrimet e detajuara dhe mesazhet e forta shoqërore.
+    </p>
+
+    <p>
+    Hugo trajtoi vazhdimisht problemet e shoqërisë si varfëria, padrejtësia, diskriminimi dhe pabarazia.
+    Ai besonte se letërsia duhet të ketë një rol moral dhe të ndihmojë në ndryshimin e shoqërisë për mirë.
+    </p>
+
+    <p>
+    Përveç shkrimit, ai ishte edhe aktiv në jetën politike dhe mbrojti të drejtat e njeriut.
+    Për shkak të qëndrimeve të tij, ai kaloi një periudhë në mërgim, por vazhdoi të shkruante vepra të mëdha.
+    </p>
+
+    <p>
+    Veprat më të njohura të tij janë “Katedralja e Parisit” dhe “Të Mjerët”, të cilat janë kthyer në kryevepra botërore.
+    </p>
+</section>
+
+<!-- MESAZHI I ZGJERUAR -->
+<section id="mesazhi">
+    <h2>💡 Mesazhi</h2>
+
+    <p>
+    Mesazhi kryesor i veprës është se njeriu nuk duhet gjykuar nga pamja e jashtme, por nga zemra dhe veprat e tij.
+    Victor Hugo tregon se shoqëria shpesh gabon kur gjykon njerëzit sipas paragjykimeve.
+    </p>
+
+    <p>
+    Përmes Quasimodos, autori tregon se bukuria e vërtetë është e brendshme dhe lidhet me mirësinë dhe ndjenjat njerëzore.
+    </p>
+
+    <p>
+    Një mesazh tjetër i rëndësishëm është rreziku i obsesionit dhe ndjenjave të pakontrolluara,
+    të cilat mund të shkatërrojnë jetën e individit dhe të tjerëve.
+    </p>
+
+    <p>
+    Gjithashtu, vepra kritikon padrejtësinë shoqërore dhe mënyrën se si shoqëria dënon të pafajshmit pa prova.
+    </p>
+
+    <p>
+    Në fund, libri jep një mesazh humanist: dashuria, drejtësia dhe mirësia janë vlera që duhet të udhëheqin jetën e njeriut.
+    </p>
+</section>
+
+<section id="momente">
+    <h2>🔥 Momentet kryesore</h2>
+
+    <div class="card">
+        <h3>Shfaqja e Esmeraldës</h3>
+        <p>Esmeralda shfaqet në Paris duke kërcyer dhe mahnit gjithë qytetin, por kjo i sjell edhe rreziqe.</p>
+    </div>
+
+    <div class="card">
+        <h3>Fiksimi i Frollos</h3>
+        <p>Frollo zhvillon obsesion për Esmeraldën, duke humbur kontrollin mbi veten.</p>
+    </div>
+
+    <div class="card">
+        <h3>Akuza e padrejtë</h3>
+        <p>Esmeralda dënohet pa faj, duke treguar padrejtësinë e shoqërisë.</p>
+    </div>
+
+    <div class="card">
+        <h3>Mbrojtja nga Quasimodo</h3>
+        <p>Quasimodo e shpëton dhe e fsheh në Katedralen Notre-Dame.</p>
+    </div>
+
+    <div class="card">
+        <h3>Ngjarjet në Katedrale</h3>
+        <p>Katedralja bëhet vendi ku ndodhin përplasjet kryesore të historisë.</p>
+    </div>
+
+    <div class="card">
+        <h3>Fundi tragjik</h3>
+        <p>Historia përfundon me tragjedi dhe pasoja të dhimbshme për personazhet.</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>Projekt Letrar | Katedralja e Parisit</p>
+</footer>
+
+</body>
+</html>
